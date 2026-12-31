@@ -1,0 +1,36 @@
+{
+  "duration_seconds": 10800,
+  "demand_factor": 1.0,
+  "gasoline_positions": 8,
+  "lpg_positions": 2,
+  "attendants": 4,
+  "cashiers": 2,
+  "lpg_probability": 0.2,
+  "cashier_probability": 0.4,
+  "setup_triangular_seconds": [
+    5,
+    10,
+    15
+  ],
+  "finish_triangular_seconds": [
+    5,
+    8,
+    15
+  ],
+  "pos_triangular_seconds": [
+    15,
+    25,
+    45
+  ],
+  "cashier_walk_triangular_seconds": [
+    10,
+    20,
+    40
+  ],
+  "departure_triangular_seconds": [
+    5,
+    10,
+    20
+  ],
+  "seed": 42
+}

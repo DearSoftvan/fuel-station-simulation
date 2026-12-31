@@ -1,0 +1,12 @@
+{
+  "n": 10000,
+  "seed": 42,
+  "D_plus": 0.0047128055943176095,
+  "D_minus": 0.012506133178435297,
+  "D": 0.012506133178435297,
+  "critical_approx": 0.013600000000000001,
+  "KS_p_reference_iid": 0.08686683476249846,
+  "reject_at_5_percent_approx": false,
+  "lag1_correlation": -5.6573592391751296e-05,
+  "note": "KS is a marginal uniformity diagnostic, not proof of independence; LCG is deterministic."
+}
